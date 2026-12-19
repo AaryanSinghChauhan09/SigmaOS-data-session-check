@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-session-check-maintenance
-description: Maintain SigmaOS-data-session-check (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-data-session-check (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-data-session-check Maintenance & Parity Skill
