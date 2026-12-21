@@ -1,6 +1,6 @@
 # SigmaOS-data-session-check Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+> Data Science Tools — Session Check — Data science and analytics integration. Part of the SigmaOS ecosystem
 
 ## Component contract
 
