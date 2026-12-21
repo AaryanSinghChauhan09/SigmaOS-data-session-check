@@ -7,7 +7,7 @@ description = "> Data Science Tools — Session Check — Data science and analy
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-data-session-check"]
 depends_on = []
 
 [maturity]
