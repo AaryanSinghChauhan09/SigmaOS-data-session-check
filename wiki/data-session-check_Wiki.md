@@ -4,7 +4,7 @@
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-session-check`
 - **Maturity:** Implemented
 - **Language:** rust
 
