@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** > Data Science Tools — Session Check — Data science and analytics integration. Part of the SigmaOS ecosystem.
+- **Description:** Ordered execution-plan CLI — validated steps run fail-fast (add/list/validate/run/clear/stats)
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-data-session-check` · Version `0.1.0` · Kind `user_management` · Category `User Management`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

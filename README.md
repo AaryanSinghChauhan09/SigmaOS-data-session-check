@@ -1,6 +1,6 @@
 # SigmaOS-data-session-check
 
-- **Description:** > Data Science Tools — Session Check — Data science and analytics integration. Part of the SigmaOS ecosystem
+- **Description:** Ordered execution-plan CLI — validated steps run fail-fast (add/list/validate/run/clear/stats)
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~374 non-empty LOC
 - **Tests:** `tests/` present

@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-data-session-check
-- **Description:** > Data Science Tools — Session Check — Data science and analytics integration. Part of the SigmaOS ecosystem
+- **Description:** Ordered execution-plan CLI — validated steps run fail-fast (add/list/validate/run/clear/stats)
 - **Implementation:** Rust — 3 source file(s), ~384 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
