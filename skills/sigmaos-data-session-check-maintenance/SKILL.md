@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-data-session-check` code, tests, mani
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-data-session-check" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
